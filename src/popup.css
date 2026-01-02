@@ -1,0 +1,6 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 12px; min-width: 260px; }
+h3 { margin: 0 0 8px; }
+button { padding: 6px 10px; cursor: pointer; }
+.hidden { display: none; }
+#preview { max-width: 100%; border: 1px solid #ddd; border-radius: 6px; }
+.row { display: flex; gap: 8px; margin-top: 8px; }

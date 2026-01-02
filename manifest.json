@@ -1,0 +1,50 @@
+{ "manifest_version": 3, 
+  "name": "PicLaTeX", 
+  "version": "0.1.0", 
+  
+  "icons": {
+    "16": "assets/16.png",
+    "32": "assets/32.png",
+    "48": "assets/48.png",
+    "128": "assets/128.png"
+  },
+
+  "action": {
+    "default_title": "PicLaTeX",
+    "default_icon": {
+      "16": "assets/16.png",
+      "32": "assets/32.png"
+    }
+  },
+
+  "background": {
+    "service_worker": "src/bg.js", 
+    "type": "module" 
+  }, 
+    
+  "permissions": [ 
+    "activeTab", 
+    "scripting", 
+    "storage", 
+    "clipboardWrite",
+    "tabs" 
+  ], 
+    
+  "host_permissions": [
+    "https://latex-ocr-proxy.zhijiel9.workers.dev/*" 
+  ],
+  
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "assets/**", 
+        "katex/**"
+      ], 
+      "matches": ["<all_urls>"] 
+    } 
+  ], 
+      
+  "content_security_policy": { 
+    "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' https://latex-ocr-proxy.zhijiel9.workers.dev; font-src 'self' data:; object-src 'none';" 
+  } 
+}

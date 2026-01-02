@@ -1,0 +1,47 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8"/>
+  <title>PicLaTeX</title>
+  <link rel="stylesheet" href="popup.css">
+  <style>
+    .hero {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      min-width:320px;
+      min-height:200px;
+      text-align:center;
+      flex-direction:column;
+      gap:10px;
+    }
+    .btn {
+      padding:8px 14px;
+      border-radius:10px;
+      border:1px solid #e5e5e5;
+      background:#fff;
+      cursor:pointer;
+    }
+    .btn.primary {
+      background:#0b64fe;
+      color:#fff;
+      border-color:#0b64fe;
+    }
+    .hidden { display:none; }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h3 style="margin:0;">PicLaTeX</h3>
+    <div>
+      <button id="select" class="btn primary">Select Area & Capture</button>
+      <button id="uploadBtn" class="btn">Upload Image / PDF</button>
+      <input id="fileInput" type="file" accept="image/*,application/pdf" class="hidden" />
+    </div>
+    <div style="font-size:12px;color:#666">Open the full panel for more features</div>
+  </div>
+
+  <script src="crop.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
