@@ -1,5 +1,5 @@
 // ================== Cloudflare Worker ==================
-const WORKER_URL = "https://latex-ocr-proxy.zhijiel9.workers.dev";
+const WORKER_URL = "";
 
 // ================== Utilities ==================
 const $ = (s) => document.querySelector(s);
